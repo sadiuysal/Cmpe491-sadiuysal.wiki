@@ -2,3 +2,6 @@
 ## Topic:
 Adversarially robust models for time series or sequential data 
 ### Progress Reports:
+[26.10.2020 - 01.11.2020](https://github.com/sadiuysal/Cmpe491-sadiuysal/wiki/26.10.2020-01.11.2020)
+
+[02.11.2020 - 08.11.2020](https://github.com/sadiuysal/Cmpe491-sadiuysal/wiki/02.11.2020-08.11.2020)
