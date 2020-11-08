@@ -59,6 +59,13 @@ Showed that it is actually possible to solve this inner maximization problem exa
 * Finding an upper bound for the optimization objective via relaxation of the network structure.
 ##### Some example networks:
 * Built three different architectures here: a two-layer or four-layer fully-connected network, and a network with four convolutional layers plus one fully-connected layer in PyTorch to be able to investigate different methods for solving the inner maximization problem.
+##### Lower bounding the inner maximization (i.e., adversarial attacks):
+
+The task of maximizing 
+<img width="225" alt="Screen Shot 2020-11-08 at 22 33 04" src="https://user-images.githubusercontent.com/23438455/98482434-5ffb6a00-2212-11eb-96cc-1e6aaf3c850e.png">
+
+* Examined the The Fast Gradient Sign Method
+* Showed what The Fast Gradient Sign Method looks like in PyTorch.
 
 #### Sections where I have trouble:
 Interpretation below in Chapter 2: 
