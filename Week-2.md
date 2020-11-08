@@ -43,11 +43,21 @@ Showed that it is actually possible to solve this inner maximization problem exa
 
 [Supplementary material](https://www.youtube.com/watch?v=CIfsB_EYsVI)
 
+[Chapter 3 - Adversarial examples, solving the inner maximization](https://adversarial-ml-tutorial.org/adversarial_examples/)
+
 #### Chapter 3 Parts:
-Will be updated soon.
+
+##### Moving to neural networks:
+* Defined n layer network model
+* Showed loss surface graph in PyTorch
+* Explained that we can move a small distance in input space (i.e., have a small perturbation), which leads to a big increase in loss. Put another way, neural networks, by the nature of their loss surfaces, are especially prone to adversarial examples.
+* Explained why we cannot solve the true robust optimization problem in this case. (Danskin's Theorem no longer holds)
+
+##### Strategies for the inner maximization:
+* 
 
 #### Sections where I have trouble:
-Interpretation below: 
+Interpretation below in Chapter 2: 
 
 <img width="796" alt="Screen Shot 2020-11-08 at 01 01 56" src="https://user-images.githubusercontent.com/23438455/98452182-00dc1d80-215e-11eb-994d-9014974d5906.png">
 
