@@ -54,7 +54,11 @@ Showed that it is actually possible to solve this inner maximization problem exa
 * Explained why we cannot solve the true robust optimization problem in this case. (Danskin's Theorem no longer holds)
 
 ##### Strategies for the inner maximization:
-* 
+* Finding a lower bound on the optimization objective. Because any feasible δ will give us a lower bound, this is equivalent to just “trying to empirically solve the optimization problem.
+* Attempt to solve the optimization problem exactly.(it is possible to construct exact solutions to the inner maximization problem in some cases.)
+* Finding an upper bound for the optimization objective via relaxation of the network structure.
+##### Some example networks:
+* Built three different architectures here: a two-layer or four-layer fully-connected network, and a network with four convolutional layers plus one fully-connected layer in PyTorch to be able to investigate different methods for solving the inner maximization problem.
 
 #### Sections where I have trouble:
 Interpretation below in Chapter 2: 
