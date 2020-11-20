@@ -8,8 +8,6 @@ Studied Links and Helpful Material:
 * https://github.com/sthalles/SimCLR
 * https://github.com/Spijkervet/SimCLR
 
-Simclr2 >> https://arxiv.org/pdf/2006.10029.pdf
-
-official >> https://github.com/google-research/simclr
+Simclr2 Paper >> https://arxiv.org/pdf/2006.10029.pdf
 
 other implementations >> https://paperswithcode.com/paper/a-simple-framework-for-contrastive-learning
