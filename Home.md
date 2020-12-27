@@ -17,3 +17,5 @@ Adversarially robust models for time series or sequential data
 [07.12.2020 - 13.12.2020](https://github.com/sadiuysal/Cmpe491-sadiuysal/wiki/Week-7)
 
 [14.12.2020 - 20.12.2020](https://github.com/sadiuysal/Cmpe491-sadiuysal/wiki/Week-8)
+
+[21.12.2020 - 27.12.2020](https://github.com/sadiuysal/Cmpe491-sadiuysal/wiki/Week-9)
